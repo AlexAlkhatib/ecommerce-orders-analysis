@@ -109,13 +109,20 @@ Le fichier final est exporté en image : `my_plot.png`.
 ## 📂 Structure du projet
 
 ```
-ecommerce_orders_analysis/
- ├── orders.xlsx
- ├── order_payment.xlsx
- ├── customers.xlsx
- ├── ecommerce_analysis.py        # ton script principal
- ├── my_plot.png                  # figure générée
- └── README.md
+ecommerce-orders-analysis/
+├── LICENSE.md
+├── README.md
+├── data/
+│   ├── customers.xlsx
+│   ├── order_payment.xlsx
+│   └── orders.xlsx
+├── ecommerce_orders_analysis.ipynb
+├── ecommerce_orders_analysis.pdf
+├── my_plot.png
+└── streamlit/
+    ├── app.py
+    └── requirements.txt
+
 ```
 
 
